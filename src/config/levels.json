@@ -1,0 +1,51 @@
+{
+  "levels": [
+    {
+      "levelId": 1,
+      "name": "初入先秦",
+      "rows": 6,
+      "cols": 6,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "levelId": 2,
+      "name": "三国风云",
+      "rows": 6,
+      "cols": 6,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "zhuge_liang",
+          "count": 8
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "levelId": 3,
+      "name": "盛唐气象",
+      "rows": 6,
+      "cols": 6,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 10
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

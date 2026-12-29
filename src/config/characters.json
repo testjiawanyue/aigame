@@ -1,0 +1,52 @@
+{
+  "characters": [
+    {
+      "id": "qin_shihuang",
+      "name": "秦始皇",
+      "dynasty": "秦",
+      "role": "皇帝",
+      "image": "assets/characters/qin_shihuang.png",
+      "description": "中国历史上第一位皇帝，统一六国，推行书同文、车同轨。"
+    },
+    {
+      "id": "han_wudi",
+      "name": "汉武帝",
+      "dynasty": "西汉",
+      "role": "皇帝",
+      "image": "assets/characters/han_wudi.png",
+      "description": "西汉皇帝，开拓疆域，派张骞出使西域，推动汉朝走向鼎盛。"
+    },
+    {
+      "id": "zhuge_liang",
+      "name": "诸葛亮",
+      "dynasty": "三国",
+      "role": "丞相",
+      "image": "assets/characters/zhuge_liang.png",
+      "description": "三国时期蜀汉丞相，以智慧与忠诚著称，著有《出师表》。"
+    },
+    {
+      "id": "cao_cao",
+      "name": "曹操",
+      "dynasty": "东汉末",
+      "role": "政治家、军事家",
+      "image": "assets/characters/cao_cao.png",
+      "description": "东汉末年政治家、军事家、文学家，曹魏政权的奠基者。"
+    },
+    {
+      "id": "li_bai",
+      "name": "李白",
+      "dynasty": "唐",
+      "role": "诗人",
+      "image": "assets/characters/li_bai.png",
+      "description": "唐代浪漫主义诗人，被誉为“诗仙”，代表作有《静夜思》等。"
+    },
+    {
+      "id": "wu_zetian",
+      "name": "武则天",
+      "dynasty": "唐",
+      "role": "皇帝",
+      "image": "assets/characters/wu_zetian.png",
+      "description": "中国历史上唯一的正统女皇帝，建立武周，重视人才选拔。"
+    }
+  ]
+}
