@@ -1,0 +1,72 @@
+{
+  "achievements": [
+    {
+      "id": "first_steps",
+      "name": "初出茅庐",
+      "description": "通关第 3 关",
+      "metric": "clearedLevels",
+      "target": 3,
+      "rewardCoins": 50
+    },
+    {
+      "id": "ten_stars",
+      "name": "小有所成",
+      "description": "主线累计获得 10 星",
+      "metric": "totalStars",
+      "target": 10,
+      "rewardCoins": 60
+    },
+    {
+      "id": "four_cards",
+      "name": "群英初识",
+      "description": "解锁 4 张人物卡",
+      "metric": "unlockedCharacters",
+      "target": 4,
+      "rewardCoins": 60
+    },
+    {
+      "id": "chain_breaker",
+      "name": "锁链克星",
+      "description": "累计破除 100 个锁链",
+      "metric": "locksBroken",
+      "target": 100,
+      "rewardCoins": 80,
+      "rewardItem": "shuffle",
+      "rewardItemCount": 1
+    },
+    {
+      "id": "chain_master",
+      "name": "连锁达人",
+      "description": "单次有效交换产生至少 4 个总消除轮次",
+      "metric": "maxChain",
+      "target": 4,
+      "rewardCoins": 80
+    },
+    {
+      "id": "thirty_stars",
+      "name": "三星达人",
+      "description": "主线累计获得 30 星",
+      "metric": "totalStars",
+      "target": 30,
+      "rewardCoins": 100
+    },
+    {
+      "id": "eight_cards",
+      "name": "集卡达人",
+      "description": "解锁 V1.0 全部 8 张人物卡",
+      "metric": "unlockedCharacters",
+      "target": 8,
+      "rewardCoins": 150
+    },
+    {
+      "id": "long_scroll",
+      "name": "华夏长卷",
+      "description": "通关第 30 关",
+      "metric": "clearedLevels",
+      "target": 30,
+      "rewardCoins": 120,
+      "rewardItem": "hammer",
+      "rewardItemCount": 1
+    }
+  ]
+}

@@ -6,7 +6,12 @@
       "dynasty": "秦",
       "role": "皇帝",
       "image": "assets/characters/qin_shihuang.png",
-      "description": "中国历史上第一位皇帝，统一六国，推行书同文、车同轨。"
+      "tileColor": "#B83A2E",
+      "description": "中国历史上第一位皇帝，统一六国，推行书同文、车同轨。",
+      "unlockLevel": 5,
+      "facts": ["统一六国，建立秦朝。", "推行书同文、车同轨、统一度量衡。", "推行郡县制，对后世行政制度影响深远。"],
+      "sourceLabel": "《史记·秦始皇本纪》",
+      "factTag": "史实"
     },
     {
       "id": "han_wudi",
@@ -14,15 +19,12 @@
       "dynasty": "西汉",
       "role": "皇帝",
       "image": "assets/characters/han_wudi.png",
-      "description": "西汉皇帝，开拓疆域，派张骞出使西域，推动汉朝走向鼎盛。"
-    },
-    {
-      "id": "zhuge_liang",
-      "name": "诸葛亮",
-      "dynasty": "三国",
-      "role": "丞相",
-      "image": "assets/characters/zhuge_liang.png",
-      "description": "三国时期蜀汉丞相，以智慧与忠诚著称，著有《出师表》。"
+      "tileColor": "#237D78",
+      "description": "西汉皇帝，开拓疆域，派张骞出使西域，推动汉朝走向鼎盛。",
+      "unlockLevel": 9,
+      "facts": ["派张骞出使西域，促进汉朝与西域交流。", "重视儒学，推动儒学成为重要治国思想。", "在位期间汉朝疆域和影响力显著扩大。"],
+      "sourceLabel": "《史记·孝武本纪》",
+      "factTag": "史实"
     },
     {
       "id": "cao_cao",
@@ -30,7 +32,27 @@
       "dynasty": "东汉末",
       "role": "政治家、军事家",
       "image": "assets/characters/cao_cao.png",
-      "description": "东汉末年政治家、军事家、文学家，曹魏政权的奠基者。"
+      "tileColor": "#7543A1",
+      "description": "东汉末年政治家、军事家、文学家，曹魏政权的奠基者。",
+      "unlockLevel": 14,
+      "facts": ["东汉末年杰出的政治家、军事家和文学家。", "推行屯田等政策，稳定北方社会秩序。", "《三国演义》对其形象有大量文学加工，需与史实区分。"],
+      "sourceLabel": "《三国志·魏书·武帝纪》",
+      "factTag": "史实与演义",
+      "notes": "“草船借箭”等情节出自《三国演义》，不是本知识卡所表述的史实。"
+    },
+    {
+      "id": "zhuge_liang",
+      "name": "诸葛亮",
+      "dynasty": "三国·蜀汉",
+      "role": "丞相",
+      "image": "assets/characters/zhuge_liang.png",
+      "tileColor": "#3E55A4",
+      "description": "三国时期蜀汉丞相，以智慧与忠诚著称。",
+      "unlockLevel": 14,
+      "facts": ["蜀汉丞相，辅佐刘备、刘禅治理蜀汉。", "治理益州，重视法度和农业生产。", "《出师表》流传后世；“草船借箭”等故事属于演义内容。"],
+      "sourceLabel": "《三国志·蜀书·诸葛亮传》",
+      "factTag": "史实与演义",
+      "notes": "三顾茅庐与草船借箭在文学作品中广为流传，学习时应区分史实与演义。"
     },
     {
       "id": "li_bai",
@@ -38,7 +60,12 @@
       "dynasty": "唐",
       "role": "诗人",
       "image": "assets/characters/li_bai.png",
-      "description": "唐代浪漫主义诗人，被誉为“诗仙”，代表作有《静夜思》等。"
+      "tileColor": "#C58B1A",
+      "description": "唐代浪漫主义诗人，被誉为“诗仙”，代表作有《静夜思》等。",
+      "unlockLevel": 18,
+      "facts": ["唐代著名诗人，有“诗仙”之称。", "诗风豪放飘逸，想象丰富。", "代表作包括《静夜思》《望庐山瀑布》等。"],
+      "sourceLabel": "《旧唐书·李白传》",
+      "factTag": "史实"
     },
     {
       "id": "wu_zetian",
@@ -46,7 +73,116 @@
       "dynasty": "唐",
       "role": "皇帝",
       "image": "assets/characters/wu_zetian.png",
-      "description": "中国历史上唯一的正统女皇帝，建立武周，重视人才选拔。"
+      "tileColor": "#A93B78",
+      "description": "中国历史上唯一的正统女皇帝，建立武周，重视人才选拔。",
+      "unlockLevel": 18,
+      "facts": ["建立武周，是中国历史上唯一的正统女皇帝。", "重视人才选拔和科举制度。", "在位期间社会经济继续发展。"],
+      "sourceLabel": "《旧唐书·则天皇后本纪》",
+      "factTag": "史实"
+    },
+    {
+      "id": "su_shi",
+      "name": "苏轼",
+      "dynasty": "北宋",
+      "role": "文学家、书画家",
+      "image": "assets/characters/su_shi.png",
+      "tileColor": "#4F8A3C",
+      "description": "北宋文学家、书画家，唐宋八大家之一，诗词文书画均有成就。",
+      "unlockLevel": 22,
+      "facts": ["北宋文学家、书画家，唐宋八大家之一。", "诗词文书画均有很高成就，作品题材广阔。", "代表作有《水调歌头·明月几时有》《念奴娇·赤壁怀古》等。"],
+      "sourceLabel": "《宋史·苏轼传》",
+      "factTag": "史实"
+    },
+    {
+      "id": "yue_fei",
+      "name": "岳飞",
+      "dynasty": "南宋",
+      "role": "军事家",
+      "image": "assets/characters/yue_fei.png",
+      "tileColor": "#8E4B2A",
+      "description": "南宋抗金名将，以忠勇和治军严明著称。",
+      "unlockLevel": 22,
+      "facts": ["南宋著名将领，长期参与抗金战争。", "治军严明，重视军纪。", "其事迹在后世文学和民间传说中广为流传。"],
+      "sourceLabel": "《宋史·岳飞传》",
+      "factTag": "史实"
+    },
+    {
+      "id": "zhu_yuanzhang",
+      "name": "朱元璋",
+      "dynasty": "明",
+      "role": "皇帝",
+      "image": "assets/characters/zhu_yuanzhang.png",
+      "tileColor": "#9A5A18",
+      "description": "明朝开国皇帝，建立明朝，重视中央集权和制度重建。",
+      "unlockLevel": 35,
+      "facts": ["明朝开国皇帝，建立明朝。", "在位期间重视恢复生产、整顿吏治。", "推行多项制度，对明代政治影响深远。"],
+      "sourceLabel": "《明史·太祖本纪》",
+      "factTag": "史实"
+    },
+    {
+      "id": "zheng_he",
+      "name": "郑和",
+      "dynasty": "明",
+      "role": "航海家、外交家",
+      "image": "assets/characters/zheng_he.png",
+      "tileColor": "#197E9A",
+      "description": "明代航海家、外交家，率领船队多次远航，促进中外交流。",
+      "unlockLevel": 35,
+      "facts": ["明代航海家、外交家。", "率领船队多次远航，到达东南亚、南亚和东非等地。", "远航促进了中外贸易和文化交流。"],
+      "sourceLabel": "《明史·郑和传》",
+      "factTag": "史实"
+    },
+    {
+      "id": "li_shizhen",
+      "name": "李时珍",
+      "dynasty": "明",
+      "role": "医药学家",
+      "image": "assets/characters/li_shizhen.png",
+      "tileColor": "#6E8B24",
+      "description": "明代医药学家，历时多年编撰《本草纲目》，对药物学发展影响深远。",
+      "unlockLevel": 35,
+      "facts": ["明代著名医药学家。", "编撰药物学巨著《本草纲目》。", "重视实地考察和整理民间医药经验。"],
+      "sourceLabel": "《明史·方伎传》",
+      "factTag": "史实"
+    },
+    {
+      "id": "lin_zexu",
+      "name": "林则徐",
+      "dynasty": "清",
+      "role": "政治家",
+      "image": "assets/characters/lin_zexu.png",
+      "tileColor": "#4A5F8F",
+      "description": "清代政治家，主张严禁鸦片，重视了解世界。",
+      "unlockLevel": 40,
+      "facts": ["清代政治家，主张严禁鸦片。", "重视了解西方情况，组织翻译外国资料。", "其爱国精神和治理实践对近代中国影响深远。"],
+      "sourceLabel": "《清史稿·林则徐传》",
+      "factTag": "史实"
+    },
+    {
+      "id": "zhan_tianyou",
+      "name": "詹天佑",
+      "dynasty": "近代",
+      "role": "铁路工程师",
+      "image": "assets/characters/zhan_tianyou.png",
+      "tileColor": "#7A5D86",
+      "description": "中国近代铁路工程师，主持修建京张铁路等重要工程。",
+      "unlockLevel": 40,
+      "facts": ["中国近代著名铁路工程师。", "主持修建京张铁路等工程。", "为中国近代铁路建设培养了大量技术人才。"],
+      "sourceLabel": "《中国铁路史》",
+      "factTag": "史实"
+    },
+    {
+      "id": "lu_xun",
+      "name": "鲁迅",
+      "dynasty": "近代",
+      "role": "文学家、思想家",
+      "image": "assets/characters/lu_xun.png",
+      "tileColor": "#4B4B4B",
+      "description": "中国近代文学家、思想家，新文化运动的重要人物。",
+      "unlockLevel": 40,
+      "facts": ["中国近代文学家、思想家。", "代表作有《狂人日记》《阿Q正传》等。", "积极参与新文化运动，对中国现代文学影响深远。"],
+      "sourceLabel": "《鲁迅全集》",
+      "factTag": "史实"
     }
   ]
 }

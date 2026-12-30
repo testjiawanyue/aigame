@@ -7,4 +7,12 @@ export const SCENE_KEYS = {
   LEVEL_SELECT: 'LevelScene',
   GAME: 'GameScene',
   RESULT: 'ResultScene',
+  ENCYCLOPEDIA: 'EncyclopediaScene',
+  DAILY: 'DailyScene',
+  ACHIEVEMENTS: 'AchievementScene',
+  SHOP: 'ShopScene',
+  CHALLENGE: 'ChallengeScene',
+  LEADERBOARD: 'LeaderboardScene',
+  PLATFORM: 'PlatformScene',
+  PRIVACY: 'PrivacyScene',
 } as const;

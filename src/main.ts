@@ -1,11 +1,19 @@
 import Phaser from 'phaser';
 import './styles/global.css';
 import { GAME_HEIGHT, GAME_WIDTH } from './config/gameConfig';
+import { AchievementScene } from './scenes/AchievementScene';
 import { BootScene } from './scenes/BootScene';
+import { ChallengeScene } from './scenes/ChallengeScene';
+import { DailyScene } from './scenes/DailyScene';
+import { EncyclopediaScene } from './scenes/EncyclopediaScene';
 import { GameScene } from './scenes/GameScene';
 import { HomeScene } from './scenes/HomeScene';
+import { LeaderboardScene } from './scenes/LeaderboardScene';
 import { LevelScene } from './scenes/LevelScene';
+import { PlatformScene } from './scenes/PlatformScene';
+import { PrivacyScene } from './scenes/PrivacyScene';
 import { ResultScene } from './scenes/ResultScene';
+import { ShopScene } from './scenes/ShopScene';
 
 const gameConfig: Phaser.Types.Core.GameConfig = {
   type: Phaser.AUTO,
@@ -27,7 +35,21 @@ const gameConfig: Phaser.Types.Core.GameConfig = {
   input: {
     activePointers: 1,
   },
-  scene: [BootScene, HomeScene, LevelScene, GameScene, ResultScene],
+  scene: [
+    BootScene,
+    HomeScene,
+    LevelScene,
+    GameScene,
+    ResultScene,
+    EncyclopediaScene,
+    ShopScene,
+    DailyScene,
+    AchievementScene,
+    ChallengeScene,
+    LeaderboardScene,
+    PlatformScene,
+    PrivacyScene,
+  ],
 };
 
 const game = new Phaser.Game(gameConfig);

@@ -1,0 +1,28 @@
+{
+  "collectibles": [
+    {
+      "id": "bamboo",
+      "name": "竹简",
+      "glyph": "简",
+      "description": "先秦至三国章节常见的收集物。"
+    },
+    {
+      "id": "coin",
+      "name": "古钱",
+      "glyph": "钱",
+      "description": "汉、唐、宋及综合章节常见的收集物。"
+    },
+    {
+      "id": "scroll",
+      "name": "诗卷",
+      "glyph": "卷",
+      "description": "唐宋文化章节常见的收集物。"
+    },
+    {
+      "id": "jade",
+      "name": "玉璧",
+      "glyph": "璧",
+      "description": "综合章节与终章常见的收集物。"
+    }
+  ]
+}

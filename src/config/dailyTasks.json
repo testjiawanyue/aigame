@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": "clear_levels",
+      "description": "通关任意关卡 2 次",
+      "target": 2,
+      "rewardCoins": 50
+    },
+    {
+      "id": "eliminate_characters",
+      "description": "累计消除任意历史人物 40 个",
+      "target": 40,
+      "rewardCoins": 50
+    },
+    {
+      "id": "locks_or_chains",
+      "description": "破除 10 个锁链，或产生 3 次额外连锁",
+      "target": 10,
+      "rewardCoins": 50
+    }
+  ]
+}

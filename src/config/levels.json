@@ -2,49 +2,1854 @@
   "levels": [
     {
       "levelId": 1,
-      "name": "初入先秦",
+      "chapterId": "chapter_1",
+      "name": "初识华夏",
       "rows": 6,
       "cols": 6,
-      "moves": 20,
+      "moves": 30,
       "targets": [
         {
           "characterId": "qin_shihuang",
           "count": 8
         }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 5,
+      "tutorial": [
+        "点击相邻人物交换，三个相同人物连成一线即可消除。"
       ]
     },
     {
       "levelId": 2,
-      "name": "三国风云",
+      "chapterId": "chapter_1",
+      "name": "一统六国",
       "rows": 6,
       "cols": 6,
+      "moves": 29,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 10
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 5,
+      "tutorial": [
+        "交换后会自动下落并补充，连续消除可获得更高分。"
+      ]
+    },
+    {
+      "levelId": 3,
+      "chapterId": "chapter_1",
+      "name": "郡县天下",
+      "rows": 7,
+      "cols": 7,
+      "moves": 28,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6
+    },
+    {
+      "levelId": 4,
+      "chapterId": "chapter_1",
+      "name": "修筑长城",
+      "rows": 7,
+      "cols": 7,
+      "moves": 27,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "tutorial": [
+        "四连会生成虎符：横四连清整行，纵四连清整列。"
+      ]
+    },
+    {
+      "levelId": 5,
+      "chapterId": "chapter_1",
+      "name": "书同文",
+      "rows": 7,
+      "cols": 7,
+      "moves": 26,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6
+    },
+    {
+      "levelId": 6,
+      "chapterId": "chapter_2",
+      "name": "大汉初兴",
+      "rows": 8,
+      "cols": 8,
+      "moves": 26,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 10
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 10
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "tutorial": [
+        "本关需要同时完成两位人物的收集目标。"
+      ]
+    },
+    {
+      "levelId": 7,
+      "chapterId": "chapter_2",
+      "name": "张骞出使",
+      "rows": 8,
+      "cols": 8,
+      "moves": 25,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6
+    },
+    {
+      "levelId": 8,
+      "chapterId": "chapter_2",
+      "name": "大漠雄风",
+      "rows": 8,
+      "cols": 8,
+      "moves": 24,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "tutorial": [
+        "五连会生成玉玺，触发时清除周围 3×3 范围。"
+      ]
+    },
+    {
+      "levelId": 9,
+      "chapterId": "chapter_2",
+      "name": "丝路驼铃",
+      "rows": 8,
+      "cols": 8,
+      "moves": 23,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6
+    },
+    {
+      "levelId": 10,
+      "chapterId": "chapter_3",
+      "name": "乱世风云",
+      "rows": 8,
+      "cols": 8,
+      "moves": 23,
+      "targets": [
+        {
+          "characterId": "cao_cao",
+          "count": 12
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "cao_cao",
+        "zhuge_liang",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6
+    },
+    {
+      "levelId": 11,
+      "chapterId": "chapter_3",
+      "name": "赤壁烽火",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "cao_cao",
+          "count": 14
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "cao_cao",
+        "zhuge_liang",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "tutorial": [
+        "横竖匹配在同一格交叉会生成烽火台，清除整行和整列。"
+      ]
+    },
+    {
+      "levelId": 12,
+      "chapterId": "chapter_3",
+      "name": "隆中对策",
+      "rows": 8,
+      "cols": 8,
+      "moves": 23,
+      "targets": [
+        {
+          "characterId": "cao_cao",
+          "count": 12
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "cao_cao",
+        "zhuge_liang",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "bamboo",
+          "count": 6
+        }
+      ],
+      "tutorial": [
+        "消除带竹简角标的人物即可收集竹简。"
+      ]
+    },
+    {
+      "levelId": 13,
+      "chapterId": "chapter_3",
+      "name": "三顾茅庐",
+      "rows": 8,
+      "cols": 8,
       "moves": 22,
       "targets": [
         {
           "characterId": "zhuge_liang",
+          "count": 12
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 10
+        }
+      ],
+      "boardPool": [
+        "zhuge_liang",
+        "cao_cao",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "bamboo",
+          "count": 6
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 4
+        }
+      ],
+      "tutorial": [
+        "锁链上的棋子不能交换；相邻消除或特殊棋子命中可解除锁链。"
+      ]
+    },
+    {
+      "levelId": 14,
+      "chapterId": "chapter_3",
+      "name": "草船借箭",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "zhuge_liang",
+          "count": 14
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "zhuge_liang",
+        "cao_cao",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "bamboo",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 15,
+      "chapterId": "chapter_4",
+      "name": "长安初盛",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 14
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 6
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "levelId": 16,
+      "chapterId": "chapter_4",
+      "name": "诗仙入京",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 16
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 17,
+      "chapterId": "chapter_4",
+      "name": "盛世长歌",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 16
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "levelId": 18,
+      "chapterId": "chapter_4",
+      "name": "大唐华章",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 18
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "levelId": 19,
+      "chapterId": "chapter_5",
+      "name": "汴京风华",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "su_shi",
+          "count": 14
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "su_shi",
+        "yue_fei",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 20,
+      "chapterId": "chapter_5",
+      "name": "东坡词韵",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "su_shi",
+          "count": 16
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "su_shi",
+        "yue_fei",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "levelId": 21,
+      "chapterId": "chapter_5",
+      "name": "精忠报国",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "yue_fei",
+          "count": 18
+        },
+        {
+          "characterId": "su_shi",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "yue_fei",
+        "su_shi",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "levelId": 22,
+      "chapterId": "chapter_5",
+      "name": "西湖清韵",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "yue_fei",
+          "count": 16
+        },
+        {
+          "characterId": "su_shi",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "yue_fei",
+        "su_shi",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 23,
+      "chapterId": "chapter_6",
+      "name": "江山如画",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "yue_fei",
+          "count": 14
+        },
+        {
+          "characterId": "qin_shihuang",
+          "count": 12
+        }
+      ],
+      "boardPool": [
+        "yue_fei",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 24,
+      "chapterId": "chapter_6",
+      "name": "群英初会",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "han_wudi",
+          "count": 14
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "han_wudi",
+        "yue_fei",
+        "qin_shihuang",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "levelId": 25,
+      "chapterId": "chapter_6",
+      "name": "山河远阔",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 16
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "su_shi"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "levelId": 26,
+      "chapterId": "chapter_6",
+      "name": "风华长卷",
+      "rows": 8,
+      "cols": 8,
+      "moves": 19,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 16
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian",
+        "su_shi"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "levelId": 27,
+      "chapterId": "chapter_6",
+      "name": "锦绣华章",
+      "rows": 8,
+      "cols": 8,
+      "moves": 19,
+      "targets": [
+        {
+          "characterId": "wu_zetian",
+          "count": 16
+        },
+        {
+          "characterId": "su_shi",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "wu_zetian",
+        "su_shi",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "levelId": 28,
+      "chapterId": "chapter_6",
+      "name": "长风万里",
+      "rows": 8,
+      "cols": 8,
+      "moves": 18,
+      "targets": [
+        {
+          "characterId": "yue_fei",
+          "count": 18
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "yue_fei",
+        "cao_cao",
+        "qin_shihuang",
+        "han_wudi",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "levelId": 29,
+      "chapterId": "chapter_6",
+      "name": "群英荟萃",
+      "rows": 8,
+      "cols": 8,
+      "moves": 24,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 6
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 6
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 6
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 6
+        },
+        {
+          "characterId": "li_bai",
+          "count": 6
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 6
+        },
+        {
+          "characterId": "su_shi",
+          "count": 6
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 6
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian",
+        "su_shi",
+        "yue_fei"
+      ],
+      "boardPoolSize": 8,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "levelId": 30,
+      "chapterId": "chapter_6",
+      "name": "华夏长卷",
+      "rows": 8,
+      "cols": 8,
+      "moves": 26,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 8
+        },
+        {
+          "characterId": "han_wudi",
           "count": 8
         },
         {
           "characterId": "cao_cao",
           "count": 8
-        }
-      ]
-    },
-    {
-      "levelId": 3,
-      "name": "盛唐气象",
-      "rows": 6,
-      "cols": 6,
-      "moves": 20,
-      "targets": [
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 8
+        },
         {
           "characterId": "li_bai",
-          "count": 10
+          "count": 8
         },
         {
           "characterId": "wu_zetian",
           "count": 8
+        },
+        {
+          "characterId": "su_shi",
+          "count": 8
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 8
         }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian",
+        "su_shi",
+        "yue_fei"
+      ],
+      "boardPoolSize": 8,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 16
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "levelId": 31,
+      "chapterId": "chapter_7",
+      "name": "大明初立",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "zhu_yuanzhang",
+          "count": 14
+        },
+        {
+          "characterId": "zheng_he",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 32,
+      "chapterId": "chapter_7",
+      "name": "七下西洋",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "zheng_he",
+          "count": 16
+        },
+        {
+          "characterId": "li_shizhen",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "bamboo",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        },
+        {
+          "type": "seal",
+          "count": 4
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 33,
+      "chapterId": "chapter_7",
+      "name": "本草济世",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "li_shizhen",
+          "count": 16
+        },
+        {
+          "characterId": "zhu_yuanzhang",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        },
+        {
+          "type": "ice",
+          "count": 6
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 34,
+      "chapterId": "chapter_7",
+      "name": "海上丝路",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "zheng_he",
+          "count": 18
+        },
+        {
+          "characterId": "li_shizhen",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "seal",
+          "count": 6
+        },
+        {
+          "type": "ice",
+          "count": 4
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 35,
+      "chapterId": "chapter_7",
+      "name": "大明华章",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "zhu_yuanzhang",
+          "count": 18
+        },
+        {
+          "characterId": "zheng_he",
+          "count": 18
+        }
+      ],
+      "boardPool": [
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 6
+        },
+        {
+          "type": "seal",
+          "count": 4
+        },
+        {
+          "type": "ice",
+          "count": 4
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 36,
+      "chapterId": "chapter_8",
+      "name": "开眼看世界",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "lin_zexu",
+          "count": 14
+        },
+        {
+          "characterId": "lu_xun",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "lin_zexu",
+        "zhan_tianyou",
+        "lu_xun",
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 37,
+      "chapterId": "chapter_8",
+      "name": "铁路报国",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "zhan_tianyou",
+          "count": 16
+        },
+        {
+          "characterId": "lin_zexu",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "lin_zexu",
+        "zhan_tianyou",
+        "lu_xun",
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "ice",
+          "count": 8
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 38,
+      "chapterId": "chapter_8",
+      "name": "文以载道",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "lu_xun",
+          "count": 16
+        },
+        {
+          "characterId": "zhan_tianyou",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "lin_zexu",
+        "zhan_tianyou",
+        "lu_xun",
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "seal",
+          "count": 6
+        },
+        {
+          "type": "ice",
+          "count": 4
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 39,
+      "chapterId": "chapter_8",
+      "name": "求索之路",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "lin_zexu",
+          "count": 18
+        },
+        {
+          "characterId": "lu_xun",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "lin_zexu",
+        "zhan_tianyou",
+        "lu_xun",
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 10
+        },
+        {
+          "type": "seal",
+          "count": 4
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 40,
+      "chapterId": "chapter_8",
+      "name": "近代曙光",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "lin_zexu",
+          "count": 18
+        },
+        {
+          "characterId": "zhan_tianyou",
+          "count": 18
+        }
+      ],
+      "boardPool": [
+        "lin_zexu",
+        "zhan_tianyou",
+        "lu_xun",
+        "zhu_yuanzhang",
+        "zheng_he",
+        "li_shizhen",
+        "qin_shihuang",
+        "han_wudi"
+      ],
+      "boardPoolSize": 8,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "seal",
+          "count": 8
+        },
+        {
+          "type": "ice",
+          "count": 8
+        }
+      ],
+      "combosEnabled": true
+    },
+    {
+      "levelId": 101,
+      "chapterId": "challenge",
+      "name": "封泥初试",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "cao_cao",
+          "count": 14
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "cao_cao",
+        "zhuge_liang",
+        "qin_shihuang",
+        "han_wudi",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "bamboo",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "seal",
+          "count": 4
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 10,
+      "rewardCoins": 100,
+      "combosEnabled": false,
+      "tutorial": [
+        "封泥棋子不能交换和匹配；相邻消除或特殊棋子范围命中可逐层去除封泥。"
+      ]
+    },
+    {
+      "levelId": 102,
+      "chapterId": "challenge",
+      "name": "薄冰初试",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 14
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 14
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 6,
+      "itemTargets": [
+        {
+          "itemId": "coin",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "ice",
+          "count": 6
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 10,
+      "rewardCoins": 100,
+      "combosEnabled": false,
+      "tutorial": [
+        "薄冰第一次被消除时只破冰，棋子保留；第二次才会真正消除。"
+      ]
+    },
+    {
+      "levelId": 103,
+      "chapterId": "challenge",
+      "name": "双符合击",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "li_bai",
+          "count": 16
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "li_bai",
+        "wu_zetian",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "su_shi"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "scroll",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 20,
+      "rewardCoins": 100,
+      "combosEnabled": true,
+      "tutorial": [
+        "直接交换两个相邻虎符，可清除两枚虎符各自所在的行与列。"
+      ]
+    },
+    {
+      "levelId": 104,
+      "chapterId": "challenge",
+      "name": "符玺联动",
+      "rows": 8,
+      "cols": 8,
+      "moves": 20,
+      "targets": [
+        {
+          "characterId": "su_shi",
+          "count": 16
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 16
+        }
+      ],
+      "boardPool": [
+        "su_shi",
+        "yue_fei",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 8
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 20,
+      "rewardCoins": 100,
+      "combosEnabled": true,
+      "tutorial": [
+        "直接交换相邻的虎符与玉玺，可以玉玺原位置为中心清除 5×5 范围。"
+      ]
+    },
+    {
+      "levelId": 105,
+      "chapterId": "challenge",
+      "name": "泥锁重重",
+      "rows": 8,
+      "cols": 8,
+      "moves": 21,
+      "targets": [
+        {
+          "characterId": "yue_fei",
+          "count": 18
+        },
+        {
+          "characterId": "qin_shihuang",
+          "count": 18
+        }
+      ],
+      "boardPool": [
+        "yue_fei",
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian"
+      ],
+      "boardPoolSize": 7,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 10
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "seal",
+          "count": 6
+        },
+        {
+          "type": "chain",
+          "count": 8
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 30,
+      "rewardCoins": 100,
+      "combosEnabled": true,
+      "tutorial": [
+        "综合处理锁链与封泥，优先制造特殊棋子打开局面。"
+      ]
+    },
+    {
+      "levelId": 106,
+      "chapterId": "challenge",
+      "name": "长卷终试",
+      "rows": 8,
+      "cols": 8,
+      "moves": 22,
+      "targets": [
+        {
+          "characterId": "qin_shihuang",
+          "count": 5
+        },
+        {
+          "characterId": "han_wudi",
+          "count": 5
+        },
+        {
+          "characterId": "cao_cao",
+          "count": 5
+        },
+        {
+          "characterId": "zhuge_liang",
+          "count": 5
+        },
+        {
+          "characterId": "li_bai",
+          "count": 5
+        },
+        {
+          "characterId": "wu_zetian",
+          "count": 5
+        },
+        {
+          "characterId": "su_shi",
+          "count": 5
+        },
+        {
+          "characterId": "yue_fei",
+          "count": 5
+        }
+      ],
+      "boardPool": [
+        "qin_shihuang",
+        "han_wudi",
+        "cao_cao",
+        "zhuge_liang",
+        "li_bai",
+        "wu_zetian",
+        "su_shi",
+        "yue_fei"
+      ],
+      "boardPoolSize": 8,
+      "itemTargets": [
+        {
+          "itemId": "jade",
+          "count": 12
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "ice",
+          "count": 8
+        },
+        {
+          "type": "seal",
+          "count": 6
+        }
+      ],
+      "isChallenge": true,
+      "unlockAfterLevel": 30,
+      "rewardCoins": 100,
+      "combosEnabled": true,
+      "tutorial": [
+        "终章试炼：综合运用全部特殊棋子、障碍与连锁规则。"
       ]
     }
   ]

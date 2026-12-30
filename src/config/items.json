@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "hammer",
+      "name": "锤子",
+      "price": 80,
+      "maxStack": 9,
+      "glyph": "锤",
+      "description": "移除一个格子的棋子或障碍层级，不触发特殊棋子范围。"
+    },
+    {
+      "id": "shuffle",
+      "name": "洗牌",
+      "price": 60,
+      "maxStack": 9,
+      "glyph": "洗",
+      "description": "重排棋盘，保证无立即三连且存在有效交换。"
+    },
+    {
+      "id": "extra_moves",
+      "name": "加步令",
+      "price": 100,
+      "maxStack": 9,
+      "glyph": "步",
+      "description": "失败时增加 5 步继续本局，当局最高 2 星。"
+    }
+  ]
+}
